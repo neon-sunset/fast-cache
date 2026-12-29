@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <Authors>neon-sunset</Authors>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <RepositoryUrl>https://github.com/neon-sunset/fast-cache</RepositoryUrl>
     <PackageProjectUrl>https://github.com/neon-sunset/fast-cache</PackageProjectUrl>
     <PackageTags>Cache;Caching;Lock-Free;Performance;MemoryCache;In-Memory;High-Load</PackageTags>
@@ -28,6 +28,7 @@ Credit to Vladimir Sadov for his implementation of NonBlocking.ConcurrentDiction
 
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)../../README.md" Pack="true" PackagePath="/" />
+    <None Include="$(MSBuildThisFileDirectory)../../LICENSE" Pack="true" PackagePath="" />
     <None Include="$(MSBuildThisFileDirectory)../../img/cached-small-transparent.png" Pack="true" PackagePath="/" />
   </ItemGroup>
 
